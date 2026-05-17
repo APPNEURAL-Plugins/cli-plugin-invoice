@@ -1,4 +1,4 @@
-# @appneural/plugin-invoice
+# @appneural/cli-plugin-invoice
 
 plugin-invoice plugin for APPNEURAL CLI
 
